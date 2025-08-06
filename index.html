@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anagha Vashista T R - Resume</title>
+
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --bg-color: #f9f9f9;
+      --text-color: #333;
+      --card-color: #fff;
+    }
+    [data-theme="dark"] {
+      --bg-color: #1c1c1c;
+      --text-color: #eaeaea;
+      --card-color: #2a2a2a;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--bg-color);
+      color: var(--text-color);
+      margin: 0;
+      padding: 1rem;
+      line-height: 1.6;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: var(--card-color);
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.08);
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .toggle-btn, .download-btn {
+      padding: 0.5rem 0.8rem;
+      border: none;
+      background: #0077cc;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.2s;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .toggle-btn:hover, .download-btn:hover {
+      background: #005fa3;
+    }
+
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .profile-pic {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #0077cc;
+    }
+
+    .intro h1 {
+      margin: 0;
+      font-size: 1.6rem;
+    }
+
+    .intro p {
+      margin: 0.3rem 0;
+      font-weight: 600;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 0.3rem;
+      margin-top: 1.5rem;
+      color: var(--text-color);
+    }
+
+    .section {
+      margin-top: 1rem;
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    .contact p {
+      margin: 0.2rem 0;
+      font-size: 0.95rem;
+    }
+
+    .icon {
+      display: inline-block;
+      vertical-align: middle;
+      margin-right: 0.4rem;
+      font-size: 1rem;
+      color: #0077cc;
+    }
+
+    .declaration {
+      margin-top: 1rem;
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+
+    .footer {
+      margin-top: 1.5rem;
+      text-align: right;
+      font-size: 0.9rem;
+    }
+
+    @media screen and (max-width: 600px) {
+      .topbar {
+        justify-content: center;
+      }
+
+      .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .profile-pic {
+        width: 100px;
+        height: 100px;
+      }
+
+      .intro h1 {
+        font-size: 1.4rem;
+      }
+
+      .intro p {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <a href="Anagha_Resume.pdf" class="download-btn" download>Download PDF</a>
+    <button class="toggle-btn" onclick="toggleTheme()">Toggle Dark Mode</button>
+  </div>
+
+  <div class="container">
+    <div class="header">
+      <img src="14.jpg" alt="Profile Photo" class="profile-pic" />
+      <div class="intro">
+        <h1>Anagha Vashista T R</h1>
+        <p>DevOps Engineer | AWS Certified Solutions Architect</p>
+      </div>
+    </div>
+
+    <div class="contact">
+      <p><strong>Email:</strong> anagha.vashista@gmail.com</p>
+      <p><strong>Phone:</strong> +91 8095971235</p>
+      <p><strong>Location:</strong> Shivamogga, India</p>
+    </div>
+
+    <div class="section">
+      <h2>Professional Summary</h2>
+      <p>
+        A certified and motivated cloud enthusiast with a professional background in project execution and team collaboration. After three years of industry experience in engineering and operations, I’ve transitioned into cloud computing and DevOps with hands-on experience in AWS infrastructure, automation tools, and CI/CD pipelines. Currently seeking a tech-driven environment where I can contribute to building scalable, secure, and automated cloud solutions.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><span class="icon"><i class="fas fa-cloud"></i></span><strong>AWS:</strong> EC2, S3, RDS, IAM, VPC, Elastic Beanstalk, CloudFormation</li>
+        <li><span class="icon"><i class="fab fa-git-alt"></i></span><strong>Git & GitHub:</strong> Branching, merging, workflows</li>
+        <li><span class="icon"><i class="fab fa-docker"></i></span><strong>Docker:</strong> Dockerfiles, Compose</li>
+        <li><span class="icon"><i class="fas fa-sync-alt"></i></span><strong>CI/CD – Jenkins:</strong> Pipelines</li>
+        <li><span class="icon"><i class="fas fa-cogs"></i></span><strong>Maven:</strong> Java/Python builds</li>
+        <li><span class="icon"><i class="fab fa-python"></i></span><strong>Scripting:</strong> Python, Shell</li>
+        <li><span class="icon"><i class="fab fa-linux"></i></span><strong>OS:</strong> Linux, Windows Server</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Certifications</h2>
+      <ul>
+        <li>AWS Certified Solutions Architect – MicroDegree</li>
+        <li>DevOps Certification – MicroDegree</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Professional Experience</h2>
+      <p><strong>DevOps Intern – MicroDegree, Bangalore</strong> <br />Feb 2025 – Apr 2025</p>
+      <ul>
+        <li>Built CI/CD pipelines using Jenkins, Git, and Docker for internal web apps.</li>
+        <li>Deployed applications on AWS EC2 and automated infrastructure with CloudFormation.</li>
+        <li>Collaborated in DevOps practices like log monitoring, troubleshooting, and system optimization.</li>
+      </ul>
+
+      <p><strong>Project Engineer – Sudha Developers, Shivamogga</strong> <br />May 2023 – Jan 2025</p>
+      <ul>
+        <li>Led cross-functional teams and improved site workflows.</li>
+        <li>Managed infrastructure logistics, scheduling, and on-site automation concepts.</li>
+      </ul>
+
+      <p><strong>Site Engineer – Atlantica Infra Pvt. Ltd., Bangalore</strong> <br />Apr 2022 – May 2023</p>
+      <ul>
+        <li>Coordinated project execution activities and collaborated with technical teams.</li>
+        <li>Developed reporting systems that improved task tracking and team accountability.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Projects</h2>
+
+      <p><strong><span class="icon"><i class="fas fa-code-branch"></i></span> CI/CD Pipeline for Containerized Web App</strong></p>
+      <ul>
+        <li>Designed a Jenkins-based pipeline integrated with Git and Docker.</li>
+        <li>Created Docker images for consistent deployment and reduced manual errors by 60%.</li>
+      </ul>
+
+      <p><strong><span class="icon"><i class="fas fa-robot"></i></span> Infrastructure Automation with Ansible</strong></p>
+      <ul>
+        <li>Used Ansible playbooks to automate AWS server configurations.</li>
+        <li>Streamlined setup across multiple environments, improving efficiency and consistency.</li>
+      </ul>
+
+      <p><strong><span class="icon"><i class="fas fa-globe"></i></span> Hosted a Static Website on AWS S3</strong></p>
+      <ul>
+        <li>Built and deployed a personal resume website using AWS S3 static website hosting.</li>
+        <li>Enabled public access via bucket policy and configured custom domain & dark mode UI.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+      <p><strong>CMR Institute of Technology, Bangalore</strong><br />
+      Bachelor of Engineering in Civil Engineering | CGPA: 7.05 | 2022</p>
+    </div>
+
+    <div class="section">
+      <h2>Personal Profile</h2>
+      <ul>
+        <li>Adaptive learner with a passion for innovation and growth.</li>
+        <li><strong>Hobbies:</strong> Swimming, Reading, Meditating, Singing</li>
+        <li><strong>Languages:</strong> English, Kannada, Hindi, Telugu</li>
+      </ul>
+    </div>
+
+    <div class="section declaration">
+      <p>I hereby declare that the information provided above is true and correct to the best of my knowledge.</p>
+    </div>
+
+    <div class="footer">
+      <p><strong>Place:</strong> Bangalore</p>
+      <p><strong>Signature:</strong> Anagha Vashista T R</p>
+    </div>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      const current = html.getAttribute("data-theme");
+      html.setAttribute("data-theme", current === "dark" ? "light" : "dark");
+    }
+  </script>
+</body>
+</html>
+
